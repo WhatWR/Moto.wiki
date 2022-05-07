@@ -1,5 +1,5 @@
 [UML class]()   
-[Package Diagram](https://google.com)    
+[Package Diagram](https://github.com/WhatWR/Moto.wiki.git)    
 [Web service]()    
 
 
